@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-nixos-maintenance
-description: Maintain SigmaOS-kernel-nixos (sigmaos): NixOS kernel meta-component for SigmaOS fallback compatibility.
+description: "Maintain SigmaOS-kernel-nixos (sigmaos): NixOS kernel meta-component for SigmaOS fallback compatibility."
 ---
 
 # SigmaOS-kernel-nixos Maintenance & Parity Skill
