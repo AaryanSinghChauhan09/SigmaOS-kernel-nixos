@@ -1,6 +1,6 @@
 # SigmaOS-kernel-nixos Component Wiki
 
-NixOS kernel meta-component for SigmaOS fallback compatibility.
+NixOS kernel meta-component for SigmaOS fallback compatibility
 
 ## Overview
 
