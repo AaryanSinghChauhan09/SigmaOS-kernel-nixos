@@ -8,6 +8,7 @@ kind = "kernel"
 version = "6.6.0"
 format = "nix"
 id = "sigmaos-kernel-nixos"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "NixOS kernel meta-component for SigmaOS fallback compatibility."
 
