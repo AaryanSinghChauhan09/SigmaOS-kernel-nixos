@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-kernel-nixos"
+name = "SigmaOS-kernel-nixos"
 kind = "kernel"
 version = "6.6.0"
 format = "nix"
